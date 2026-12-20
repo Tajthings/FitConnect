@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #faf7f2;
+  color: #111;
+  padding: 48px 32px 48px 272px;
+}
+
+.menubar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background: #fff;
+  border-right: 1px solid #ece6dd;
+  padding: 32px 24px;
+  overflow-y: auto;
+}
+
+#logo {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+#logo2 {
+  color: #d9480f;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#options a {
+  display: block;
+  padding: 12px 16px;
+  font-size: 16px;
+  color: #6b6b6b;
+  text-decoration: none;
+  border-radius: 12px;
+}
+
+#options a:hover {
+  background: #f5f1ea;
+  color: #111;
+}
+
+#options a.active {
+  background: #fff1ea;
+  color: #d9480f;
+  font-weight: 500;
+}
+
+#o7 {
+  margin-top: 32px;
+}
+
+#lblbox {
+  max-width: 720px;
+  margin: 0 auto 28px;
+}
+
+#lblHome {
+  display: block;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+
+#lblcom {
+  display: block;
+  font-size: 17px;
+  color: #6b6b6b;
+}
+
+#notifylist {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.notify {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid #ece6dd;
+  border-radius: 20px;
+  padding: 18px 22px;
+  margin-bottom: 12px;
+}
+
+.notifytag {
+  flex-shrink: 0;
+  width: 84px;
+  padding: 6px 0;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+  color: #d9480f;
+  background: #fff1ea;
+  border-radius: 999px;
+}
+
+.notifybody {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.notifytext {
+  font-size: 16px;
+}
+
+.notifytime {
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+@media (max-width: 900px) {
+  body {
+    padding: 32px 20px 32px 220px;
+  }
+
+  .menubar {
+    width: 200px;
+    padding: 28px 16px;
+  }
+
+  #lblHome {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 600px) {
+  .notify {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}

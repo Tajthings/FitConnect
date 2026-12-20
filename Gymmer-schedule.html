@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Gymmer-schedule.css">
+    <title>Schedule</title>
+</head>
+<body>
+    <div>
+
+        <div class="menubar">
+            <label id="logo">Fit<label id="logo2">Connect</label></label>
+            <div id="options">
+                <a href="home.php" id="o1">Home</a>
+                <a href="find-gym.html" id="o2">Find Gyms</a>
+                <a href="Gymmer-Notification.html" id="o3">Notifications</a>
+                <a href="Member-info.php" id="o4">My Info</a>
+                <a href="Gymmer-schedule.html" id="o5" class="active">Schedule</a>
+                <a href="Gymmer-schedule.html" id="o6">Messages</a>
+                <a href="login.html" id="o7">Sign out</a>
+            </div>
+        </div>
+
+        <div id="lblbox">
+            <label id="lblHome">Schedule</label>
+            <label id="lblcom">Your sessions this week.</label>
+        </div>
+
+        <div class="card">
+            <h3>This week</h3>
+
+            <div class="daysection">
+                <span class="dayname">Sunday</span>
+                <div id="day-Sunday"></div>
+            </div>
+            <div class="daysection">
+                <span class="dayname">Monday</span>
+                <div id="day-Monday"></div>
+            </div>
+            <div class="daysection">
+                <span class="dayname">Tuesday</span>
+                <div id="day-Tuesday"></div>
+            </div>
+            <div class="daysection">
+                <span class="dayname">Wednesday</span>
+                <div id="day-Wednesday"></div>
+            </div>
+            <div class="daysection">
+                <span class="dayname">Thursday</span>
+                <div id="day-Thursday"></div>
+            </div>
+            <div class="daysection">
+                <span class="dayname">Friday</span>
+                <div id="day-Friday"></div>
+            </div>
+            <div class="daysection">
+                <span class="dayname">Saturday</span>
+                <div id="day-Saturday"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Your trainer</h3>
+            <p id="trainerinfo">Loading...</p>
+        </div>
+
+    </div>
+
+    <script src="Gymmer-Schedule.js"></script>
+</body>
+</html>

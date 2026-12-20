@@ -1,0 +1,235 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #faf7f2;
+  color: #111;
+
+  padding: 48px 32px 48px 272px;
+}
+
+
+.menubar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background: #fff;
+  border-right: 1px solid #ece6dd;
+  padding: 32px 24px;
+  overflow-y: auto;
+}
+
+#logo {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+#logo2 {
+  color: #d9480f;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#options a {
+  display: block;
+  padding: 12px 16px;
+  font-size: 16px;
+  color: #6b6b6b;
+  text-decoration: none;
+  border-radius: 12px;
+}
+
+#options a:hover {
+  background: #f5f1ea;
+  color: #111;
+}
+
+#options a.active {
+  background: #fff1ea;
+  color: #d9480f;
+  font-weight: 500;
+}
+
+#o6 {
+  margin-top: 32px;   
+}
+
+
+#lblbox {
+  max-width: 720px;
+  margin: 0 auto 28px;
+}
+
+#lblHome {
+  display: block;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+
+#lblcom {
+  display: block;
+  font-size: 17px;
+  color: #6b6b6b;
+}
+
+
+#searchbox {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  height: 48px;
+  margin: 0 auto 24px;
+  padding: 0 20px;
+  font-size: 16px;
+  font-family: inherit;
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  border-radius: 999px;
+  outline: none;
+}
+
+#searchbox:focus {
+  border-color: #d9480f;
+  box-shadow: 0 0 0 3px rgba(217, 72, 15, 0.15);
+}
+
+
+#gymlist {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.gymcard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid #ece6dd;
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.gymphoto {
+  width: 110px;
+  height: 110px;
+  flex-shrink: 0;         
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0e9df;
+  border-radius: 16px;
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+.gyminfo {
+  flex: 1;                  
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.gymdist {
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+.gymname {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.gymfeat {
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+.gymid {
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+.gymprice {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+
+.gymbtns {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.gymbtns button {
+  width: 96px;
+  height: 38px;
+  font-size: 14px;
+  font-family: inherit;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.btnRequest {
+  color: #fff;
+  background: #d9480f;
+  border: none;
+}
+
+#options a.active {
+  background: #fff1ea;
+  color: #d9480f;
+  font-weight: 500;
+}
+
+.btnRequest:hover {
+  background: #bf3f0c;
+}
+
+.btnView {
+  color: #111;
+  background: #fff;
+  border: 1px solid #dcdcdc;
+}
+
+.btnView:hover {
+  background: #f5f1ea;
+}
+
+
+@media (max-width: 900px) {
+  body {
+    padding: 32px 20px 32px 220px;  
+  }
+
+  .menubar {
+    width: 200px;
+    padding: 28px 16px;
+  }
+
+ .gymphoto {
+  width: 110px;
+  height: 110px;
+  flex-shrink: 0;          
+  object-fit: cover;        
+  background: #f0e9df;      
+  border-radius: 16px;
+}
+}

@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #faf7f2;
+  color: #111;
+
+  padding: 40px 32px 48px 272px;
+}
+
+
+.menubar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background: #fff;
+  border-right: 1px solid #ece6dd;
+  padding: 32px 24px;
+  overflow-y: auto;
+}
+
+#logo {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+#logo2 {
+  color: #d9480f;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#options a {
+  display: block;
+  padding: 12px 16px;
+  font-size: 16px;
+  color: #6b6b6b;
+  text-decoration: none;
+  border-radius: 12px;
+}
+
+#options a:hover {
+  background: #f5f1ea;
+  color: #111;
+}
+
+#options a.active {
+  background: #fff1ea;
+  color: #d9480f;
+  font-weight: 500;
+}
+
+#o6 {
+  margin-top: 32px;  
+}
+
+
+#lblbox,
+#gallery,
+#aboutbox,
+#joinwrap {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+#lblbox {
+  margin-bottom: 28px;
+}
+
+#backlink {
+  display: inline-block;
+  font-size: 15px;
+  color: #6b6b6b;
+  text-decoration: none;
+  margin-bottom: 24px;
+}
+
+#backlink:hover {
+  color: #d9480f;
+}
+
+#lblHome {
+  display: block;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+
+#lblcom {
+  display: block;
+  font-size: 17px;
+  color: #6b6b6b;
+}
+
+
+#gallery {
+  margin-bottom: 24px;
+}
+
+#mainphoto {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2.4 / 1;
+  object-fit: cover;         
+  background: #f0e9df;      
+  border-radius: 24px;
+  margin-bottom: 16px;
+}
+
+#thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);   
+  gap: 16px;
+}
+
+#thumbs img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  background: #f0e9df;
+  border-radius: 20px;
+}
+
+
+#aboutbox {
+  background: #fff;
+  border: 1px solid #ece6dd;
+  border-radius: 24px;
+  padding: 28px 24px;
+  margin-bottom: 24px;
+}
+
+#aboutbox h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+#desc {
+  font-size: 16px;
+  color: #6b6b6b;
+  margin-bottom: 16px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 0;
+  border-top: 1px solid #f0ebe3;
+}
+
+.key {
+  color: #6b6b6b;
+}
+
+.val {
+  text-align: right;
+}
+
+
+#btnJoin {
+  height: 52px;
+  padding: 0 32px;
+  font-size: 16px;
+  font-family: inherit;
+  color: #fff;
+  background: #d9480f;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+#btnJoin:hover {
+  background: #bf3f0c;
+}
+
+
+@media (max-width: 900px) {
+  body {
+    padding: 32px 20px 32px 220px;   
+  }
+
+  .menubar {
+    width: 200px;
+    padding: 28px 16px;
+  }
+
+  #lblHome {
+    font-size: 34px;
+  }
+}

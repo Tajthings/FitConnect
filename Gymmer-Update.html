@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Gymmer-Update.css">
+    <title>Update Info</title>
+</head>
+<body>
+    <div>
+
+        <div class="menubar">
+            <label id="logo">Fit<label id="logo2">Connect</label></label>
+            <div id="options">
+                <a href="home.html" id="o1">Home</a>
+                <a href="find-gym.html" id="o2">Find Gyms</a>
+                <a href="Gymmer-Notification.html" id="o3">Notifications</a>
+                <a href="Member-info.html" id="o4" class="active">My Info</a>
+                <a href="Gymmer-schedule.html" id="o5">Schedule</a>
+                <a href="#" id="o6">Messages</a>
+                <a href="login.html" id="o7">Sign out</a>
+            </div>
+        </div>
+
+        <div id="lblbox">
+            <a href="Member-info.html" id="backlink">&larr; Back to My Info</a>
+            <label id="lblHome">Update info</label>
+            <label id="lblcom">Change your details and save.</label>
+        </div>
+
+        <div class="card">
+            <h3>Display picture</h3>
+            <div id="picrow">
+                <img id="profilephoto" src="https://picsum.photos/seed/gymmer1/300/300" alt="Profile photo">
+                <input type="file" id="imgInput" accept="image/*" hidden>
+                <button type="button" class="btnLight" id="btnChoose">Choose photo</button>
+                <button type="button" class="btnLight" id="btnRemove">Remove</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Personal details</h3>
+
+            <div class="row">
+                <div class="field">
+                    <label for="fullname">Full name</label>
+                    <input type="text" id="fullname" placeholder="Arif Mahmud">
+                    <span class="error" id="fullnameError"></span>
+                </div>
+                <div class="field">
+                    <label for="phone">Phone</label>
+                    <input type="text" id="phone" placeholder="01711000101">
+                    <span class="error" id="phoneError"></span>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="arif.mahmud@gmail.com">
+                    <span class="error" id="emailError"></span>
+                </div>
+                <div class="field">
+                    <label for="address">Address</label>
+                    <select id="address">
+                        <option value="">Select your area</option>
+                        <option value="Mirpur">Mirpur</option>
+                        <option value="Dhanmondi">Dhanmondi</option>
+                        <option value="Gulshan">Gulshan</option>
+                        <option value="Banani">Banani</option>
+                        <option value="Uttara">Uttara</option>
+                        <option value="Mohammadpur">Mohammadpur</option>
+                        <option value="Bashundhara">Bashundhara</option>
+                        <option value="Motijheel">Motijheel</option>
+                    </select>
+                    <span class="error" id="addressError"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Password</h3>
+            <p class="hint">Leave blank to keep your current password.</p>
+
+            <div class="row">
+                <div class="field">
+                    <label for="password">New password</label>
+                    <input type="password" id="password" placeholder="New password">
+                    <span class="error" id="passwordError"></span>
+                </div>
+                <div class="field">
+                    <label for="confirmPassword">Confirm password</label>
+                    <input type="password" id="confirmPassword" placeholder="Confirm password">
+                    <span class="error" id="confirmPasswordError"></span>
+                </div>
+            </div>
+        </div>
+
+        <div id="actionrow">
+            <button type="button" id="btnSave">Save changes</button>
+            <button type="button" id="btnCancel">Cancel</button>
+        </div>
+
+    </div>
+</body>
+</html>
