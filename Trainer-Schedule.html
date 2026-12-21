@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Trainer-schedule.css">
+    <title>Trainer Schedule</title>
+</head>
+<body>
+    <div>
+
+        <div class="menubar">
+            <label id="logo">Fit<label id="logo2">Connect</label></label>
+            <label id="roletext"><a href="Trainer-info.php">Trainer</a></label>
+            <div id="options">
+                <a href="trainer-home.html" id="o1">Home</a>
+                <a href="trainer-Job.html" id="o2">Gym Jobs</a>
+                <a href="T-Gymmers.html" id="o3">Gymmers</a>
+                <a href="Trainer-Notification.html" id="o4">Notifications</a>
+                <a href="Trainer-Schedule.html" id="o5">Messages</a>
+                <a href="Trainer-Schedule.html" id="o6" class="active">Schedule</a>
+                <a href="login.html" id="o8">Sign out</a>
+            </div>
+        </div>
+
+        <div id="lblbox">
+            <label id="lblHome">Schedule</label>
+            <label id="lblcom">Your sessions this week.</label>
+        </div>
+
+        <div id="week">
+
+            <div class="daysection">
+                <h3 class="dayname">Sunday</h3>
+                <div class="sessionlist" id="day-Sunday">
+                    <!-- dummy box, JS will generate these later -->
+                    <div class="sessionbox">
+                        <span class="sname">Arif Mahmud</span>
+                        <span class="sid">ID 2</span>
+                        <span class="stime">6:00 AM</span>
+                        <span class="sworkout">Pushups, dumbbells</span>
+                    </div>
+                    <div class="sessionbox">
+                        <span class="sname">Nusrat Jahan</span>
+                        <span class="sid">ID 5</span>
+                        <span class="stime">5:00 PM</span>
+                        <span class="sworkout">Squats, lunges</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="daysection">
+                <h3 class="dayname">Monday</h3>
+                <div class="sessionlist" id="day-Monday"></div>
+            </div>
+
+            <div class="daysection">
+                <h3 class="dayname">Tuesday</h3>
+                <div class="sessionlist" id="day-Tuesday"></div>
+            </div>
+
+            <div class="daysection">
+                <h3 class="dayname">Wednesday</h3>
+                <div class="sessionlist" id="day-Wednesday"></div>
+            </div>
+
+            <div class="daysection">
+                <h3 class="dayname">Thursday</h3>
+                <div class="sessionlist" id="day-Thursday"></div>
+            </div>
+
+            <div class="daysection">
+                <h3 class="dayname">Friday</h3>
+                <div class="sessionlist" id="day-Friday"></div>
+            </div>
+
+            <div class="daysection">
+                <h3 class="dayname">Saturday</h3>
+                <div class="sessionlist" id="day-Saturday"></div>
+            </div>
+
+        </div>
+
+        <div class="card" id="addcard">
+            <h3>Add a session</h3>
+
+            <label for="memberId">Member ID</label>
+            <input type="text" id="memberId" placeholder="2">
+
+            <label for="day">Day</label>
+            <select id="day">
+                <option value="Sunday">Sunday</option>
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+                <option value="Saturday">Saturday</option>
+            </select>
+
+            <label for="time">Time</label>
+            <input type="text" id="time" placeholder="6:00 AM">
+
+            <label for="workout">Workout types</label>
+            <input type="text" id="workout" placeholder="Pushups, dumbbells">
+
+            <button type="button" id="btnPublish">Publish</button>
+        </div>
+
+    </div>
+    <script src="Trainer-Schedule.js"></script>
+</body>
+</html>

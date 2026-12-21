@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #faf7f2;
+  color: #111;
+  padding: 48px 32px 48px 272px;
+}
+
+/* ---------- side menu ---------- */
+.menubar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background: #161616;
+  padding: 32px 24px;
+  overflow-y: auto;
+}
+
+#logo {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+#logo2 {
+  color: #ff7a3d;
+}
+
+#roletext {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #9a9a9a;
+  margin-bottom: 32px;
+}
+
+#roletext a {
+  color: #9a9a9a;
+  text-decoration: none;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#options a {
+  display: block;
+  padding: 12px 16px;
+  font-size: 16px;
+  color: #b5b5b5;
+  text-decoration: none;
+  border-radius: 12px;
+}
+
+#options a:hover {
+  background: #232323;
+  color: #fff;
+}
+
+#options a.active {
+  background: #262626;
+  color: #ff7a3d;
+  font-weight: 500;
+}
+
+#o8 {
+  margin-top: 32px;
+}
+
+/* ---------- heading ---------- */
+#lblbox {
+  max-width: 720px;
+  margin: 0 auto 28px;
+}
+
+#lblHome {
+  display: block;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+
+#lblcom {
+  display: block;
+  font-size: 17px;
+  color: #6b6b6b;
+}
+
+/* ---------- week ---------- */
+#week {
+  max-width: 720px;
+  margin: 0 auto 16px;
+}
+
+.daysection {
+  margin-bottom: 24px;
+}
+
+.dayname {
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.sessionlist {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sessionbox {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid #ece6dd;
+  border-radius: 18px;
+  padding: 16px 20px;
+}
+
+.sname {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.sid {
+  width: 70px;
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+.stime {
+  width: 90px;
+  font-size: 15px;
+  color: #d9480f;
+}
+
+.sworkout {
+  flex: 1;
+  font-size: 15px;
+  color: #6b6b6b;
+  text-align: right;
+}
+
+/* ---------- add session card ---------- */
+.card {
+  max-width: 720px;
+  margin: 0 auto 16px;
+  background: #fff;
+  border: 1px solid #ece6dd;
+  border-radius: 24px;
+  padding: 24px;
+}
+
+.card h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+#addcard label {
+  display: block;
+  font-size: 14px;
+  color: #6b6b6b;
+  margin-bottom: 8px;
+}
+
+#addcard select,
+#addcard input {
+  display: block;
+  width: 100%;
+  height: 48px;
+  padding: 0 20px;
+  margin-bottom: 16px;
+  font-size: 16px;
+  font-family: inherit;
+  color: #111;
+  background: #fff;
+  border: 1px solid #dcdcdc;
+  border-radius: 999px;
+  outline: none;
+}
+
+#addcard select:focus,
+#addcard input:focus {
+  border-color: #d9480f;
+}
+
+#btnPublish {
+  height: 44px;
+  padding: 0 24px;
+  font-size: 15px;
+  font-family: inherit;
+  color: #fff;
+  background: #d9480f;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+#btnPublish:hover {
+  background: #bf3f0c;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 900px) {
+  body {
+    padding: 32px 20px 32px 220px;
+  }
+
+  .menubar {
+    width: 200px;
+    padding: 28px 16px;
+  }
+
+  #lblHome {
+    font-size: 34px;
+  }
+
+  .sessionbox {
+    flex-wrap: wrap;
+  }
+
+  .sworkout {
+    text-align: left;
+    flex-basis: 100%;
+  }
+}
