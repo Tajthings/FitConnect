@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #faf7f2;
+  color: #111;
+
+  padding: 48px 32px 48px 272px;
+}
+
+
+.menubar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background: #161616;
+  padding: 32px 24px;
+  overflow-y: auto;
+}
+
+#logo {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+#logo2 {
+  color: #ff7a3d;
+}
+
+#roletext {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #9a9a9a;
+  margin-bottom: 32px;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#options a {
+  display: block;
+  padding: 12px 16px;
+  font-size: 16px;
+  color: #b5b5b5;
+  text-decoration: none;
+  border-radius: 12px;
+}
+
+#options a:hover {
+  background: #232323;
+  color: #fff;
+}
+
+#options a.active {
+  background: #262626;
+  color: #ff7a3d;
+  font-weight: 500;
+}
+
+#o7 {
+  margin-top: 32px;
+}
+
+
+#lblbox {
+  max-width: 720px;
+  margin: 0 auto 28px;
+}
+
+#lblHome {
+  display: block;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+
+#lblcom {
+  display: block;
+  font-size: 17px;
+  color: #6b6b6b;
+}
+
+
+#mypost {
+  max-width: 720px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border: 1px solid #ece6dd;
+  border-radius: 24px;
+  padding: 24px;
+}
+
+#inp1 {
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  padding: 0 20px;
+  font-size: 16px;
+  font-family: inherit;
+  border: 1px solid #dcdcdc;
+  border-radius: 999px;
+  outline: none;
+}
+
+#inp1:focus {
+  border-color: #d9480f;
+  box-shadow: 0 0 0 3px rgba(217, 72, 15, 0.15);
+}
+
+#btnPost {
+  height: 48px;
+  padding: 0 28px;
+  font-size: 16px;
+  font-family: inherit;
+  color: #fff;
+  background: #d9480f;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+#btnPost:hover {
+  background: #bf3f0c;
+}
+
+
+/* Add photo row */
+#postbottom {
+  max-width: 720px;
+  margin: 0 auto 28px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 8px;
+}
+
+#postImage {
+  display: none;            /* the label acts as the button */
+}
+
+#btnPhoto {
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+  padding: 0 20px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #d9480f;
+  background: #fff;
+  border: 1px solid #ece6dd;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+#btnPhoto:hover {
+  background: #fff3ec;
+  border-color: #d9480f;
+}
+
+#fileName {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+  color: #6b6b6b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+#feed {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.postcard {
+  background: #fff;
+  border: 1px solid #ece6dd;
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+.posthead {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0e9df;
+  color: #555;
+  font-weight: 500;
+  border-radius: 50%;
+}
+
+.postuser {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+
+.postname {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.roletag {
+  padding: 1px 10px;
+  font-size: 13px;
+  border: 1px solid #dcdcdc;
+  border-radius: 999px;
+}
+
+.posttext {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.postimg {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: #f0e9df;
+  border-radius: 16px;
+  margin-top: 16px;
+}
+
+.postactions {
+  display: flex;
+  gap: 16px;
+}
+
+.actbtn {
+  font-size: 15px;
+  font-family: inherit;
+  color: #6b6b6b;
+  background: none;
+  border: none;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.actbtn:hover {
+  color: #d9480f;
+}
+
+
+@media (max-width: 900px) {
+  body {
+    padding: 32px 20px 32px 220px;
+  }
+
+  .menubar {
+    width: 200px;
+    padding: 28px 16px;
+  }
+
+  #lblHome {
+    font-size: 34px;
+  }
+}

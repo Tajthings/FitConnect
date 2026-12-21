@@ -1,0 +1,216 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #faf7f2;
+  color: #111;
+
+  padding: 48px 32px 48px 272px;
+}
+
+
+.menubar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 240px;
+  height: 100vh;
+  background: #161616;
+  padding: 32px 24px;
+  overflow-y: auto;
+}
+
+#logo {
+  display: block;
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+#logo2 {
+  color: #ff7a3d;
+}
+
+#roletext {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #9a9a9a;
+  margin-bottom: 32px;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#options a {
+  display: block;
+  padding: 12px 16px;
+  font-size: 16px;
+  color: #b5b5b5;
+  text-decoration: none;
+  border-radius: 12px;
+}
+
+#options a:hover {
+  background: #232323;
+  color: #fff;
+}
+
+#options a.active {
+  background: #262626;
+  color: #ff7a3d;
+  font-weight: 500;
+}
+
+#o7 {
+  margin-top: 32px;   
+}
+
+
+#lblbox {
+  max-width: 720px;
+  margin: 0 auto 28px;
+}
+
+#lblHome {
+  display: block;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+
+#lblcom {
+  display: block;
+  font-size: 17px;
+  color: #6b6b6b;
+}
+
+
+#gymmerlist {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.gymmercard {
+  background: #fff;
+  border: 1px solid #ece6dd;
+  border-radius: 24px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+
+
+.gymmerhead {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.gymmerphoto {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;            
+  object-fit: cover;
+  background: #f0e9df;
+  border-radius: 50%;
+}
+
+.gymmername {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);   
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: #faf7f2;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.statlabel {
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+.statvalue {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+
+.gymmerbtns {
+  display: flex;
+  flex-wrap: wrap;           
+  gap: 8px;
+}
+
+.gymmerbtns button {
+  height: 38px;
+  padding: 0 20px;
+  font-size: 14px;
+  font-family: inherit;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.btnProfile,
+.btnMessage {
+  color: #111;
+  background: #fff;
+  border: 1px solid #dcdcdc;
+}
+
+.btnProfile:hover,
+.btnMessage:hover {
+  background: #f5f1ea;
+}
+
+.btnSession {
+  color: #fff;
+  background: #d9480f;
+  border: none;
+}
+
+.btnSession:hover {
+  background: #bf3f0c;
+}
+
+
+@media (max-width: 900px) {
+  body {
+    padding: 32px 20px 32px 220px;   
+  }
+
+  .menubar {
+    width: 200px;
+    padding: 28px 16px;
+  }
+
+  #lblHome {
+    font-size: 34px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);  
+  }
+}
